@@ -15,4 +15,4 @@ Add modal
 
 - Added basic search function.
 - Completed.
-- One issue: truncate query string to remove leading and trailing white space..
+- One issue: truncate query string to remove leading and trailing white space.
