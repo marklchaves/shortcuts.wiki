@@ -11,8 +11,12 @@ Add modal
 - Move delete icon
 - Add delete confirmation
 
+## 21-23 February 2020
+
+- Added JSON export and import.
+- Fixed _trim_ on search query string.
+
 ## 20 February 2020
 
 - Added basic search function.
-- Completed.
-- One issue: truncate query string to remove leading and trailing white space.
+- One issue: _trim_ query string to remove leading and trailing white space.
