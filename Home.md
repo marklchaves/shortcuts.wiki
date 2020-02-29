@@ -11,6 +11,10 @@ Add modal
 - Move delete icon
 - Add delete confirmation
 
+## 29 February 2020
+
+Fixed issue where name field could only be edited as a search result.
+
 ## 21-23 February 2020
 
 - Added JSON export and import.
